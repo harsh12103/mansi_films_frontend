@@ -21,3 +21,13 @@ dist
 *.rar
 *.zip
 *.7z
+node_modules
+dist
+*.mp4
+*.mov
+*.avi
+*.exe
+*.rar
+*.zip
+*.7z
+*.iso
