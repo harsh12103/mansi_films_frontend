@@ -1,0 +1,143 @@
+@import "tailwindcss";
+:root{
+    --bg: #070607;
+    --card: #0f0f10;
+    --muted: #9ca3af26;
+    --gold: #BFA77A;
+    --accent: linear-gradient(90deg,#BFA77A,#E2C98A);
+  }
+  video {
+    border-radius: 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  }
+  video:hover {
+    transform: scale(1.02);
+    transition: transform 0.5s ease;
+  }
+  
+  body {
+    background: radial-gradient(circle at top, #111 0%, #000 100%);
+    color: white;
+    overflow-x: hidden;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  img {
+    transition: all 0.4s ease;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+  
+  /* Fonts */
+  body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #fff; background: var(--bg); }
+  h1,h2,h3,h4 { font-family: 'Playfair Display', serif; color: #fff; }
+  
+  /* Buttons */
+  .btn-gold {
+    background: var(--accent);
+    color: #070607;
+    box-shadow: 0 6px 18px rgba(247, 245, 244, 0);
+  }
+  
+  /* Card */
+  .card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.04); }
+  
+  /* Hero cinematic helpers */
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.55));
+  }
+  
+  /* Film grain (subtle) */
+  .film-grain::after{
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900"><filter id="n"><feTurbulence baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23n)" opacity="0.04"/></svg>');
+    mix-blend-mode: overlay;
+  }
+  
+  /* Vignette */
+  .vignette::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0) 40%, rgba(0,0,0,0.55) 100%);
+    pointer-events:none;
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.8));
+    z-index: 10;
+  }
+  @keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.85; transform: scale(1.05); }
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse-slow 4s ease-in-out infinite;
+  }
+  
+  
+  /* Gallery masonry helper */
+  .masonry {
+    column-count: 1;
+    column-gap: 1rem;
+  }
+  @media(min-width:640px){ .masonry{ column-count:2 } }
+  @media(min-width:1024px){ .masonry{ column-count:3 } }
+  .masonry > .masonry-item {
+    display:inline-block;
+    width:100%;
+    margin:0 0 1rem;
+    break-inside: avoid;
+  }
+  .masonry-item img { width:100%; height:auto; display:block; border-radius:12px; }
+  
+  /* Subtle hover lift */
+  .hover-lift { transition: transform .35s cubic-bezier(.2,.9,.3,1), box-shadow .35s; }
+  .hover-lift:hover { transform: translateY(-6px); box-shadow: 0 14px 40px rgba(2,6,23,0.6); }
+  
+  /* Testimonials slide */
+  .testimonial { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:1.25rem; border-radius:14px; }
+
+
+
+
+
+
+  video {
+    transition: transform 0.7s ease, filter 0.6s ease;
+  }
+  
+  video:hover {
+    filter: brightness(1.1) saturate(1.15);
+  }
+  
+  /* Smooth overall page transitions */
+  body {
+    scroll-behavior: smooth;
+    background: radial-gradient(circle at top, #0b0b0b 0%, #000 100%);
+  }
+  

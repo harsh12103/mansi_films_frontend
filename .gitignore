@@ -1,0 +1,23 @@
+# Build & cache
+node_modules
+dist
+.vite
+.env
+
+# Media
+*.mp4
+*.avi
+*.mov
+*.exe
+*.rar
+*.zip
+
+node_modules
+dist
+*.mp4
+*.avi
+*.mov
+*.exe
+*.rar
+*.zip
+*.7z
